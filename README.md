@@ -100,9 +100,13 @@ These instances were used in the computational experiments reported in the assoc
 
 Citation
 
-If you use these instances in your research, please cite the associated dataset:
+If you use these benchmark instances in your research, please cite the following dataset:
 
-DOI: -------
+Mello, A. S. (2026). EHVRPWSD Benchmark Instances (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25386790
+
+Please also cite the associated research paper when referring to the problem formulation or the computational results.
+
+DOI: https://doi.org/10.5281/zenodo.25386790
 
 Please also cite the original research paper when referring to the problem formulation or the computational results.
 
